@@ -1,0 +1,121 @@
+/*
+ * Groups Tracking WordPress Plugin
+ * Copyright: Ming's IT Services Ltd.
+ * Licensed under Ming's IT Services Ltd.
+ * All rights reserved.
+ * Disclaimer:  While Ming's IT Services Ltd. makes every effort to deliver high quality products, we do not 
+ *                guarantee that our products are free from defects. Our software is provided “as is," and you use the 
+ *                software at your own risk.
+ *                We make no warranties as to performance, merchantability, fitness for a particular purpose, or any 
+ *                other warranties whether expressed or implied.
+ *                No oral or written communication from or information provided by Ming's IT Services Ltd. 
+ *                shall create a warranty.
+ *                Under no circumstances shall Ming's IT Services Ltd. be liable for direct, indirect, special, 
+ *                incidental, or consequential damages resulting from the use, misuse, or inability to use this software, 
+ *                even if Ming's IT Services Ltd. has been advised of the possibility of such damages.
+ * */
+
+header#site-header, header#site-header * {
+    height: 0px !important;
+    width: 0px !important;
+    z-index: -100 !important;
+    color: white !important;
+    border: none !important;
+    display: none !important;
+}
+
+div.menu-modal.cover-modal.header-footer-group, div.menu-modal.cover-modal.header-footer-group * {
+    height: 0px !important;
+    width: 0px !important;
+    z-index: -100 !important;
+    color: white !important;
+    border: none !important;
+}
+
+div#welcomepage p#welcometitle {
+    font-size: 2em;
+    font-weight: bold;
+}
+
+button.welcomebutton {
+    margin-bottom: 20px;
+}
+
+.tab * {box-sizing: border-box}
+
+.tab {
+  position: absolute;
+  background-color: #f1f1f1;
+  top: 0px;
+  left : 0px;
+  width: 0px;
+  height: 100%;
+  opacity: 1;
+  z-index: 100000;
+}
+
+.tab-toggle-button-container {
+    width: 23px;
+    height: 48px;
+    position: absolute;
+    z-index: 0;
+    top: 8px;
+    left: 100%;
+    background-color: rgb(255,255,255);
+    line-height: 48px;
+}
+
+.tab-toggle-button-container:hover {
+    cursor: pointer;
+}
+
+.tab #tabcontent {
+    overflow: scroll;
+    height: 100%;
+}
+
+.tab p {
+    font-size: 1em;
+    padding-left: 16px;
+    padding-right: 16px;
+    width: 100%;
+}
+
+.tab select {
+    font-size: 1em;
+    padding: 6px;
+    width: 100%;
+}
+
+.tab input {
+    font-size: 1em;
+    padding: 6px 6px;
+    width: 100%;
+}
+
+.tab button.tablinks {
+  display: block;
+  background-color: #f1f1f1;
+  color: black;
+  padding: 22px 16px;
+  width: 100%;
+  border: none;
+  outline: none;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.1s;
+  font-size: 1em;
+}
+
+.tab button:hover {
+  background-color: #ddd;
+  text-decoration: none !important;
+}
+
+.tab button.active {
+  background-color: #ccc;
+}
+
+p.warning {
+  color:red;
+}
